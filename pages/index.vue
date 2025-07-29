@@ -1,6 +1,23 @@
 <template>
   <div id="mainPage">
     <Carousel />
+    <div class="categories">
+        <div class="title">
+          <div class="none"></div>
+          <p>Категории</p>
+          <NuxtLink to="">
+              Открыть каталог
+          </NuxtLink>
+        </div>
+        <div class="items">
+          <NuxtLink to="" class="item">
+            <div class="image">
+              <img src="/static/images/4.jpg" alt="">
+            </div>
+            <NuxtLink to="" class="link">Саженцы</NuxtLink>
+          </NuxtLink>
+        </div>
+    </div>
   </div>
 </template>
 
