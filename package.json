@@ -13,17 +13,27 @@
     "@nuxt/fonts": "^0.11.4",
     "@nuxt/icon": "^1.15.0",
     "@nuxt/image": "^1.10.0",
-    "@nuxtjs/i18n": "^10.0.3",
+    "@nuxtjs/i18n": "^9.5.3",
+    "axios": "^1.11.0",
     "gulp-autoprefixer": "^9.0.0",
     "gulp-clean-css": "^4.3.0",
     "gulp-concat": "^2.6.1",
     "gulp-sass": "^6.0.1",
-    "nuxt": "^3.17.7",
+    "i18n": "^0.15.1",
+    "nuxt": "^3.16.0",
+    "paths": "^0.1.1",
     "sass": "^1.89.2",
-    "vue": "^3.5.17",
-    "vue-router": "^4.5.1"
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "resolutions": {
+    "defu": "6.1.2"
   },
   "devDependencies": {
-    "gulp": "^5.0.1"
+    "@nuxtjs/i18n": "^9.0.0",
+    "gulp": "^5.0.0"
+  },
+  "engines": {
+    "node": "18.x"
   }
 }

@@ -87,6 +87,28 @@
                 font-weight: bold;
             }
         }
+        .languages {
+            position: relative;
+            .langs {
+                z-index: 100;
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, 20%);
+                background-color: white;
+                border-radius: 10px;
+                overflow: hidden;
+                p {
+                    transition: .3s ease;
+                    padding: 10px;
+                    &:hover{
+                        cursor: pointer;
+                        background-color: black;
+                        color: white;
+                    }
+                }
+            }
+        }
     }
 }
 
@@ -115,9 +137,9 @@
                 background-position: center center;
                 width: 200px;
                 height: 54px;
-                transition: .3s ease;
+                transition: 0.3s ease;
                 cursor: pointer;
-                &:hover{
+                &:hover {
                     background-color: transparent;
                     border: 1px solid #fff;
                     color: white;
@@ -178,7 +200,7 @@
             }
         }
         .right {
-            .social{
+            .social {
                 display: flex;
                 gap: 15px;
             }
