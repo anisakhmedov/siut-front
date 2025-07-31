@@ -1,5 +1,5 @@
 <template>
-    <div id="Header">
+    <div id="Header" class="_container">
         <div class="logo">
             <img src="/static/icons/logo.png" alt="">
         </div>
