@@ -8,7 +8,7 @@
       <NuxtLink :to="$localePath('/blueberry')">Голубика</NuxtLink>
       <NuxtLink :to="$localePath('/plants')">Растения</NuxtLink>
       <NuxtLink :to="$localePath('/garden')">Для Сада</NuxtLink>
-      <NuxtLink :to="$localePath('/garden')">Доставка</NuxtLink>
+      <NuxtLink :to="$localePath('/delivery')">Доставка</NuxtLink>
       <div class="search">
         <img src="/static/icons/search.svg" class="icon">
         <div class="field">
