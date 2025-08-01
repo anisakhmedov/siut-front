@@ -514,3 +514,58 @@
         }
     }
 }
+
+#aboutUs {
+    .topInfo {
+        margin-top: 100px;
+        display: flex;
+        margin-bottom: 40px;
+        justify-content: space-between;
+        .disc {
+            width: 60%;
+            h1 {
+                font-size: 40px;
+            }
+            p {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+                margin-top: 10px;
+                span {
+                    font-size: 20px;
+                }
+            }
+        }
+        .social {
+            width: 40%;
+            flex-direction: column;
+            display: flex;
+            align-items: center;
+            .block{
+            }
+            ul {
+                margin-top: 10px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                li {
+                    display: flex;
+                    align-items: center;
+                    gap: 10px;
+                    font-size: 25px;
+                    img {
+                        width: 50px;
+                        height: 50px;
+                        filter: invert(100%);
+                    }
+                }
+            }
+        }
+    }
+    .map {
+        h1 {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+    }
+}
