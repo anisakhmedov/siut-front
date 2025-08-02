@@ -90,6 +90,7 @@
         .languages {
             position: relative;
             .langs {
+                display: none;
                 z-index: 100;
                 position: absolute;
                 top: 50%;
@@ -541,7 +542,7 @@
             flex-direction: column;
             display: flex;
             align-items: center;
-            .block{
+            .block {
             }
             ul {
                 margin-top: 10px;
@@ -566,6 +567,191 @@
         h1 {
             text-align: center;
             margin-bottom: 35px;
+        }
+    }
+}
+
+#catalogue {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    aside {
+        height: 760px;
+        position: sticky;
+        border-radius: 26px;
+        top: 20px;
+        overflow-y: auto;
+        width: 100%;
+        border: 1px solid black;
+    }
+    main {
+        grid-column: span 3;
+        .filterBlock {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+            gap: 5px;
+            img {
+                width: 25px;
+            }
+            .search {
+                width: 50%;
+                grid-column: span 3;
+                padding: 10px 22px;
+                border-radius: 60px;
+                display: flex;
+                border: 1px solid #000;
+                input {
+                    border: none;
+                    padding-left: 10px;
+                    font-size: 20px;
+                    height: 100%;
+                    outline: none;
+                    width: 100%;
+                }
+            }
+            .select {
+                padding: 10px 22px;
+                cursor: pointer;
+                border-radius: 60px;
+                width: 25%;
+                border: 1px solid #000;
+                position: relative;
+                .items {
+                    display: none;
+                    cursor: pointer;
+                    overflow: hidden;
+                    border-radius: 25px;
+                    top: 110%;
+                    left: 0;
+                    border: 1px solid #1d1d1d;
+                    right: 0;
+                    background-color: red;
+                    position: absolute;
+                    &.active {
+                        display: block;
+                    }
+                    .item {
+                        width: 100%;
+                        cursor: pointer;
+                        padding: 10px 22px;
+                        // line-height: 25px;
+                        height: 100%;
+                        font-size: 16px;
+                        transition: 0.3s ease;
+                        background-color: #fff;
+                        &:hover {
+                            cursor: pointer;
+                            color: white;
+                            background-color: #1d1d1d;
+                        }
+                    }
+                }
+                position: relative;
+                z-index: 1;
+                .pokr {
+                    background-color: transparent;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    bottom: 0;
+                    z-index: 2;
+                    position: absolute;
+                }
+                label {
+                    display: flex;
+                    justify-content: space-between;
+                    span {
+                        font-size: 20px;
+                        font-weight: bold;
+                    }
+                }
+            }
+        }
+        .wrapper {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            grid-auto-rows: 250px;
+            gap: 20px;
+            .item {
+                display: flex;
+                border-radius: 26px;
+                overflow: hidden;
+                background-color: #a6a6a640;
+                img {
+                    width: 250px;
+                    height: 100%;
+                    object-fit: cover;
+                }
+                .disc {
+                    width: calc(100% - 250px);
+                    padding: 20px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 12px;
+                    h3{
+                        font-size: 20px;
+                        font-weight: bold;
+                    }
+                    p{
+                        color: #4e4e4e;
+                        font-size: 16px;
+                        font-weight: bold;
+                    }
+                    button{
+                        width: fit-content;
+                        padding: 12px 20px;
+                        border: none;
+                        background-color: #1d1d1d;
+                        color: white;
+                        border-radius: 10px;
+                    }
+                    .added{
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        .nav{
+                            display: flex;
+                            align-items: center;
+                            gap: 5px;
+                            div{
+                                display: flex;
+                                align-items: center;
+                            }
+                            img{
+                                width: 15px;
+                            }
+                            input{
+                                min-width: 15px;
+                                text-align: center;
+                                max-width: 25px;
+                                background-color: transparent;
+                                border: none;
+                                outline: none;
+                                font-size: 18px;
+                            }
+                            .val{
+
+                                display: flex;
+                                align-items: center;
+                                border-radius: 5px;
+                                justify-content: center;
+                                width: fit-content;
+                                height: 25px;
+                                border: 1px solid #1d1d1d;
+                                color: #1d1d1d;
+                            }
+                        }
+                        button{
+                            color: #1d1d1d;
+                            border: 1px solid #1d1d1d;
+                            background-color: transparent;
+                            font-weight: bold;
+                        }
+                    }
+                }
+            }
         }
     }
 }

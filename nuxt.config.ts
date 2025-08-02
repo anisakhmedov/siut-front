@@ -20,7 +20,7 @@ export default defineNuxtConfig({
       ]
     },
   },
-  modules: ['@nuxtjs/i18n'],
+  modules: ['@nuxtjs/i18n', '@nuxt/icon'],
   runtimeConfig: {
     public: {
       apiBase: 'http://localhost:6000/',
@@ -36,4 +36,4 @@ export default defineNuxtConfig({
       { code: 'ru', name: 'Russia', file: 'ru.json' }
     ]
   },
-});
+});     

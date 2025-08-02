@@ -4,10 +4,11 @@
       <img src="/static/icons/logo.png" alt="">
     </div>
     <nav>
-      <NuxtLink :to="$localePath('/carts')">{{$t("hello")}}</NuxtLink>
-      <NuxtLink :to="$localePath('/blueberry')">Голубика</NuxtLink>
-      <NuxtLink :to="$localePath('/plants')">Растения</NuxtLink>
-      <NuxtLink :to="$localePath('/garden')">Для Сада</NuxtLink>
+      <NuxtLink :to="$localePath({ path: '/catalogue', query: { category: 'carts' } })">Тележки</NuxtLink>
+      <NuxtLink :to="$localePath({ path: '/catalogue', query: { category: 'blueberry' } })">Голубика</NuxtLink>
+      <NuxtLink :to="$localePath({ path: '/catalogue', query: { category: 'plants' } })">Растения</NuxtLink>
+      <NuxtLink :to="$localePath({ path: '/catalogue', query: { category: 'garden' } })">Для Сада</NuxtLink>
+
       <NuxtLink :to="$localePath('/delivery')">Доставка</NuxtLink>
       <div class="search">
         <img src="/static/icons/search.svg" class="icon">
