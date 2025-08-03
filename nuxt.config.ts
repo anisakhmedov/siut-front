@@ -9,7 +9,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/style.css'],
   app: {
     head: {
-      title: 'BRATFARM', // default fallback title
+      title: 'Student CRM', // default fallback title
       charset: 'utf-16',
       viewport: 'width=device-width, initial-scale=1, maximum-scale=1',
       htmlAttrs: {
@@ -20,20 +20,9 @@ export default defineNuxtConfig({
       ]
     },
   },
-  modules: ['@nuxtjs/i18n', '@nuxt/icon'],
   runtimeConfig: {
     public: {
       apiBase: 'http://localhost:6000/',
     }
-  },
-  i18n: {
-    strategy: 'prefix_except_default',
-    defaultLocale: 'en',
-    lazy: true,
-    langDir: 'locales/',
-    locales: [
-      { code: 'en', name: 'English', file: 'en.json' },
-      { code: 'ru', name: 'Russia', file: 'ru.json' }
-    ]
   },
 });     

@@ -10,16 +10,11 @@
     "postinstall": "nuxt prepare"
   },
   "dependencies": {
-    "@nuxt/fonts": "^0.11.4",
-    "@nuxt/icon": "^1.15.0",
-    "@nuxt/image": "^1.10.0",
-    "@nuxtjs/i18n": "^9.5.3",
     "axios": "^1.11.0",
     "gulp-autoprefixer": "^9.0.0",
     "gulp-clean-css": "^4.3.0",
     "gulp-concat": "^2.6.1",
     "gulp-sass": "^6.0.1",
-    "i18n": "^0.15.1",
     "nuxt": "^3.16.0",
     "paths": "^0.1.1",
     "sass": "^1.89.2",
@@ -30,7 +25,6 @@
     "defu": "6.1.2"
   },
   "devDependencies": {
-    "@nuxtjs/i18n": "^9.0.0",
     "gulp": "^5.0.0"
   },
   "engines": {
